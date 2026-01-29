@@ -1,0 +1,93 @@
+{
+  "passed": [
+    {
+      "test": "Threading Conflicts",
+      "status": "PASS",
+      "message": "Threading safe: 1000 operations completed",
+      "timestamp": "2026-01-25T18:20:43.492244",
+      "details": null
+    },
+    {
+      "test": "Resource Exhaustion",
+      "status": "PASS",
+      "message": "Resources managed: 41.51MB final memory",
+      "timestamp": "2026-01-25T18:20:44.326497",
+      "details": null
+    },
+    {
+      "test": "API Rate Limiting",
+      "status": "PASS",
+      "message": "All 20 API calls successful",
+      "timestamp": "2026-01-25T18:21:21.639524",
+      "details": null
+    },
+    {
+      "test": "File System Conflicts",
+      "status": "PASS",
+      "message": "Concurrent file access handled",
+      "timestamp": "2026-01-25T18:21:22.276847",
+      "details": null
+    },
+    {
+      "test": "Configuration Issues",
+      "status": "PASS",
+      "message": "All required paths and directories accessible",
+      "timestamp": "2026-01-25T18:21:28.343229",
+      "details": null
+    },
+    {
+      "test": "Network Failure Handling",
+      "status": "PASS",
+      "message": "All 2 network failure scenarios handled",
+      "timestamp": "2026-01-25T18:21:31.537806",
+      "details": null
+    }
+  ],
+  "failed": [],
+  "warnings": [
+    {
+      "test": "Deadlock Detection",
+      "status": "WARN",
+      "message": "Potential deadlock detected (threads still alive)",
+      "timestamp": "2026-01-25T18:21:26.791436",
+      "details": null
+    }
+  ],
+  "critical": [
+    {
+      "test": "Import Dependencies",
+      "status": "CRITICAL",
+      "message": "Test crashed: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject",
+      "timestamp": "2026-01-25T18:20:42.834870",
+      "details": "Traceback (most recent call last):\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\system_stress_test.py\", line 662, in run_all_tests\n    test_func()\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\system_stress_test.py\", line 92, in test_imports\n    __import__(module)\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\__init__.py\", line 59, in <module>\n    from pandas.core.api import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\core\\api.py\", line 1, in <module>\n    from pandas._libs import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\_libs\\__init__.py\", line 18, in <module>\n    from pandas._libs.interval import Interval\n  File \"interval.pyx\", line 1, in init pandas._libs.interval\nValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject\n"
+    },
+    {
+      "test": "Concurrent Initialization",
+      "status": "CRITICAL",
+      "message": "Initialization test crashed: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject",
+      "timestamp": "2026-01-25T18:20:44.848281",
+      "details": "Traceback (most recent call last):\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\system_stress_test.py\", line 217, in test_concurrent_initialization\n    from master_code_single import (\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\master_code_single.py\", line 22, in <module>\n    import base64, hashlib, logging, urllib3, csv, pandas as pd, sqlite3, smtplib, webbrowser\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\__init__.py\", line 59, in <module>\n    from pandas.core.api import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\core\\api.py\", line 1, in <module>\n    from pandas._libs import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\_libs\\__init__.py\", line 18, in <module>\n    from pandas._libs.interval import Interval\n  File \"interval.pyx\", line 1, in init pandas._libs.interval\nValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject\n"
+    },
+    {
+      "test": "All Systems Running",
+      "status": "CRITICAL",
+      "message": "System runtime test crashed: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject",
+      "timestamp": "2026-01-25T18:20:45.371133",
+      "details": "Traceback (most recent call last):\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\system_stress_test.py\", line 264, in test_all_systems_running\n    from master_code_single import UltimateMasterSystem\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\master_code_single.py\", line 22, in <module>\n    import base64, hashlib, logging, urllib3, csv, pandas as pd, sqlite3, smtplib, webbrowser\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\__init__.py\", line 59, in <module>\n    from pandas.core.api import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\core\\api.py\", line 1, in <module>\n    from pandas._libs import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\_libs\\__init__.py\", line 18, in <module>\n    from pandas._libs.interval import Interval\n  File \"interval.pyx\", line 1, in init pandas._libs.interval\nValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject\n"
+    },
+    {
+      "test": "Error Handling",
+      "status": "CRITICAL",
+      "message": "Error handling test crashed: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject",
+      "timestamp": "2026-01-25T18:21:27.316392",
+      "details": "Traceback (most recent call last):\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\system_stress_test.py\", line 462, in test_error_handling\n    from master_code_single import UltimateMasterSystem\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\master_code_single.py\", line 22, in <module>\n    import base64, hashlib, logging, urllib3, csv, pandas as pd, sqlite3, smtplib, webbrowser\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\__init__.py\", line 59, in <module>\n    from pandas.core.api import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\core\\api.py\", line 1, in <module>\n    from pandas._libs import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\_libs\\__init__.py\", line 18, in <module>\n    from pandas._libs.interval import Interval\n  File \"interval.pyx\", line 1, in init pandas._libs.interval\nValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject\n"
+    },
+    {
+      "test": "Shutdown and Cleanup",
+      "status": "CRITICAL",
+      "message": "Shutdown test crashed: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject",
+      "timestamp": "2026-01-25T18:21:27.825918",
+      "details": "Traceback (most recent call last):\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\system_stress_test.py\", line 510, in test_shutdown_cleanup\n    from master_code_single import UltimateMasterSystem\n  File \"C:\\Users\\phrec\\OneDrive\\Documents\\master_code_single.py\", line 22, in <module>\n    import base64, hashlib, logging, urllib3, csv, pandas as pd, sqlite3, smtplib, webbrowser\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\__init__.py\", line 59, in <module>\n    from pandas.core.api import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\core\\api.py\", line 1, in <module>\n    from pandas._libs import (\n  File \"C:\\Users\\phrec\\AppData\\Roaming\\Python\\Python311\\site-packages\\pandas\\_libs\\__init__.py\", line 18, in <module>\n    from pandas._libs.interval import Interval\n  File \"interval.pyx\", line 1, in init pandas._libs.interval\nValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject\n"
+    }
+  ]
+}

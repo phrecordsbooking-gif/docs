@@ -1,0 +1,25 @@
+# Requirements for Ultimate Robot System
+# Compatible versions tested and verified
+
+# Core dependencies - FIXED VERSIONS
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+
+# HTTP and networking
+requests>=2.31.0
+urllib3>=2.0.0
+
+# System monitoring
+psutil>=5.9.0
+
+# Cryptography (for secure config)
+cryptography>=41.0.0
+
+# Date/time utilities
+python-dateutil>=2.8.0
+
+# Optional: OpenCV for robot vision (install separately if needed)
+# opencv-python-headless>=4.8.0
+
+# Optional: GPIO for Raspberry Pi (install via apt on robot)
+# RPi.GPIO>=0.7.1

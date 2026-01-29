@@ -1,0 +1,17 @@
+[Unit]
+Description=Ultimate Robot System
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/robot_system
+Environment="PATH=/home/pi/robot_system/robot_env/bin"
+ExecStart=/home/pi/robot_system/robot_env/bin/python3 /home/pi/robot_system/ULTIMATE_ROBOT_SYSTEM.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
